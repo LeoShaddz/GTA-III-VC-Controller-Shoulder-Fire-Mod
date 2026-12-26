@@ -4,7 +4,7 @@ This mod makes it possible to fire using one shoulder button while aiming with t
 
 # Installation
 1. Install the Ultimate Asi Loader and Modloader in in the game's root folder
-2. Extract the file "GTA.VC.Controller.Shoulder.Fire.Mod.v1.0.zip"
+2. Extract the file "GTA.III.Controller.Shoulder.Fire.Mod.v1.0.zip" or "GTA.VC.Controller.Shoulder.Fire.Mod.v1.0.zip"
 3. Copy the "Controller Shoulder Fire" folder into the "modloader" folder, which is located in your game's root directory.
 4. Done
 
